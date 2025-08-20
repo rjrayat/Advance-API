@@ -1,0 +1,24 @@
+*{
+    font-family: "Lato", sans-serif;
+}
+
+.menu-item {
+    background-color:#ffffff;
+    color: black;
+}
+
+.menu-item li {
+    color: #131313;
+    font-family: "Lato", sans-serif;
+}
+
+.self-center {
+    font-family: "Lato", sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+}
+
+.active {
+    background-color: #d2eff1;
+    border-radius: 50px;
+}
